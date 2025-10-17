@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-mode-1760726793
+  annotations:
+    github.com/project-slug: sf34gsd/test-mode-1760726793
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
